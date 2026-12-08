@@ -1,0 +1,6 @@
+{
+  "name": "The Paraclete Print Shop",
+  "description": "Professional Nigerian print media e-commerce website for custom banners, flyers, business cards, picture frames, and corporate stationery with WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
