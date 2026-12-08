@@ -850,8 +850,8 @@ export const AdminDashboardPage: React.FC<AdminDashboardPageProps> = ({
           </div>
 
           <div className="p-3 bg-white rounded-xl border border-neutral-200 text-[11px] text-neutral-500 space-y-1">
-            <p className="font-semibold text-neutral-800">Admin User:</p>
-            <p className="font-mono text-neutral-600 truncate">{adminUser.email}</p>
+            <p className="font-semibold text-neutral-800">Admin Session:</p>
+            <p className="font-medium text-neutral-600 truncate">{adminUser.display_name || 'Administrator'}</p>
           </div>
         </aside>
 

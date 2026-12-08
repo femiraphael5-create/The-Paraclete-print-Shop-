@@ -1119,7 +1119,7 @@ class DataService {
       console.error('[Supabase Auth Error] signInWithPassword:', error);
       throw new Error(
         error?.message ||
-          'Invalid email or password. Make sure this account exists in Supabase Dashboard → Authentication → Users.'
+          'Invalid password. Verify your password in Supabase Dashboard → Authentication → Users.'
       );
     }
 
